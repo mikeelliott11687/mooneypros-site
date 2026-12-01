@@ -225,3 +225,12 @@ a.mi-badge img{display:block;width:100%;height:auto;background:transparent;borde
 #mike-elliott-ceo-and-founder a.mi-badge{width:76px;max-width:75%;margin-top:8px}
 #mike-elliott-ceo-and-founder a.mi-badge img{width:100%;max-width:100%;height:auto}
 #mike-elliott-master-instructor{scroll-margin-top:96px}
+/* Additions for the instructors page update, 2026-12-01.
+   Append this block to the end of assets/style.css. Do not replace the file. */
+.cred-lead{margin:0 0 16px;padding:16px 18px;background:var(--blue-50);border-left:4px solid var(--blue-900);border-radius:6px}
+.cred-lead h3{margin:0 0 8px;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue-900);text-align:left}
+.cred-lead ul{margin:0;padding-left:1.2em}
+.cred-lead li{margin:6px 0;color:var(--gray-700)}
+.choose-lead{font-size:18px;color:var(--gray-700);margin:0 0 22px;text-align:left}
+#how-to-choose-a-mooney-instructor{scroll-margin-top:96px}
+#mike-elliott-ceo-and-founder{scroll-margin-top:96px}
